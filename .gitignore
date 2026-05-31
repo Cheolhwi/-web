@@ -8,3 +8,14 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Node / frontend build
+node_modules/
+dist/
+coverage/
+
+# Generated gallery data
+src/data/gallery.generated.json
+
+# Brainstorming companion state
+.superpowers/

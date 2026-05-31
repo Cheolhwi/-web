@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 960">
+  <defs>
+    <linearGradient id="bg5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4bb7d8" />
+      <stop offset="100%" stop-color="#1c446a" />
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="960" fill="url(#bg5)" />
+  <circle cx="1080" cy="220" r="150" fill="#fff6d8" opacity="0.55" />
+  <path
+    d="M332 790C430 466 571 240 706 240C841 240 982 466 1080 790"
+    fill="#f4fbff"
+    opacity="0.92"
+  />
+  <path
+    d="M516 734C557 538 623 382 708 382C793 382 866 538 907 734"
+    fill="#d1ecff"
+    opacity="0.94"
+  />
+  <text x="700" y="140" font-size="64" font-family="Arial, sans-serif" text-anchor="middle" fill="#fffdf7">Saber Moon</text>
+  <text x="700" y="860" font-size="52" font-family="Arial, sans-serif" text-anchor="middle" fill="#fffdf7">Moonlit Armor Portrait</text>
+</svg>

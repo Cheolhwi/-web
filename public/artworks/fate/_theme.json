@@ -1,0 +1,9 @@
+{
+  "title": "Fate",
+  "order": 2,
+  "coverImage": "rin/rin-magic.svg",
+  "heroImages": [
+    "rin/rin-magic.svg",
+    "saber/saber-moon.svg"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "title": "魔卡少女樱",
+  "order": 1,
+  "coverImage": "sakura/sakura-spring.svg",
+  "heroImages": [
+    "sakura/sakura-spring.svg",
+    "tomoyo/tomoyo-stage.svg"
+  ]
+}

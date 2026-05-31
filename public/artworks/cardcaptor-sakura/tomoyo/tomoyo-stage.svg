@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 960">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7ad2ff" />
+      <stop offset="100%" stop-color="#7d6ff1" />
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="960" fill="url(#bg3)" />
+  <circle cx="250" cy="230" r="120" fill="#ffffff" opacity="0.46" />
+  <circle cx="1170" cy="250" r="126" fill="#d6f5ff" opacity="0.33" />
+  <path
+    d="M295 790C398 490 558 250 700 250C842 250 1002 490 1105 790"
+    fill="#f3f4ff"
+    opacity="0.93"
+  />
+  <path
+    d="M476 750C520 564 600 410 697 410C794 410 878 564 920 750"
+    fill="#dcdbff"
+    opacity="0.94"
+  />
+  <text x="700" y="142" font-size="64" font-family="Arial, sans-serif" text-anchor="middle" fill="#fffdf7">Tomoyo Stage</text>
+  <text x="700" y="860" font-size="52" font-family="Arial, sans-serif" text-anchor="middle" fill="#fffdf7">Stage Costume Portrait</text>
+</svg>
